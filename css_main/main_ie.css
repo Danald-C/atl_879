@@ -1,0 +1,31 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+#userprofile_Section_content ul li div:hover{
+	color:#999;
+	cursor:pointer;
+	}
+#userprofile_Section_content ul li div[class=userP_input] input{
+	font-family: 'Bitter', "Helvetica", 'Georgia', 'Times', 'Times' 'New Roman', 'serif';
+	font-size: 1em;
+	padding:.7em 0 0 .7em;
+	margin:0;
+    outline:0;
+}
+
+#userprofile_Section_content ul li[class=P_pic_container] div{
+	background:#999;
+	width: 200px;
+	height: 200px;
+	}
+/*#userprofile_Section_content ul li[class=P_pic_container] div input[type=file]{
+	top:0;
+	left:0;
+	display:block;
+	background-color:#000;
+	width:200px;
+	line-height:300px;
+	padding:0;
+	margin:0;
+	}*/

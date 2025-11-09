@@ -1,0 +1,213 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+
+#login_Content_1{
+background:#f5f5f5;
+border:1px solid #c8c8c8;
+width:800px;
+height:auto;
+margin:0 auto 15px auto;
+border-radius:10px;
+}
+
+
+
+#login_Content_1 #login_Left_Section{
+	float:left;
+	width:490px;
+}
+#login_Content_1 #login_Left_Section_Title{
+	width:499px;
+	height:50px;
+	border-bottom:solid 3px orange;
+	background:url('images/contenttitle_BG.png');
+}
+#login_Content_1 #login_Left_Section_Title h3{
+	color:#666;
+	padding:15px 0 0 15px;
+	margin:0px;
+	font:1.5em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+}
+#login_Content_1 #login_Left_Section_Content{
+	width:auto;
+}
+#login_Content_1 #login_Left_Section_Content p{
+	margin:10px;
+	padding:10px;
+	font:1.5em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+}
+#login_Content_1 #aside_Login_Section{
+	height:350px;
+	float:left;
+	width:300px;
+	border-left:solid 1px #c8c8c8;
+	background:#fff;
+}
+#login_Content_1 #aside_Login_Section_Title{
+	width:265px;
+	height:50px;
+	margin:0 0 15px 15px;
+	border-bottom:solid 3px orange; background:url('images/contenttitle_BG.png');
+}
+#login_Content_1 #aside_Login_Section_Title h3{
+	color:#666;
+	padding:15px 0 0 15px;
+	margin:0px;
+	font:1.5em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+}
+#login_Content_1 #aside_Login_Section_Content{
+	width:265px;
+	height:220px;
+	margin:0 0 15px 15px;
+}
+
+
+
+#login_Content_1 form{
+	font-family: 'Bitter', "Helvetica", 'Georgia', 'Times', 'Times' 'New Roman', 'serif';
+	font-size: 1em;
+	width: auto;
+	height: auto;
+	margin:0 auto;
+}
+#login_Content_1 input{
+	font-family: 'Bitter', "Helvetica", 'Georgia', 'Times', 'Times' 'New Roman', 'serif';
+	font-size: 1em;
+	width: 251px;
+	height: 2em;
+	padding:0.2em 0.5em 0.2em 0.5em;
+	margin:5px 0;
+	color:#000;
+	background:#ffffff;
+	border-top:solid 1px #fff;
+	border-left:solid 2px orange;
+	border-right:solid 2px orange;
+	border-bottom:solid 1px #fff;
+    outline:0;
+}
+#login_Content_1 .login_Submit{
+	position:relative;
+	top:0;
+	right:0;
+	background: #fff; /* IE needs this */
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+	/* IE 8 */
+    filter: alpha(opacity=0); /* IE 5-7 */
+    opacity: 0;
+	color: transparent;
+	border: none;
+	outline: none;
+	width:266px;
+	height: 2.5em;
+	cursor:pointer;
+	z-index: 999;
+}
+#login_Content_1 .login_SubmitBG{
+	position:relative;
+	top:-45px;
+	margin:0;
+	display: block;
+	background:orange;
+	border:1px solid orange;
+	color:#ffffff;
+    font:1.2em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	width:264px;
+	line-height: 2em;
+	text-align:center;
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	-webkit-font-smoothing: antialiased;
+}
+#login_Content_1 h4{
+	display:block;
+	margin:15px 0;
+	padding:5px;
+	border-bottom:solid 3px orange;
+	color:#666;
+    font:1.2em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	}
+	
+	
+	
+	
+	
+	
+
+
+
+
+#reply_Login{
+	position:absolute;
+	background:#fff;
+	border:1px solid orange;
+	margin:0 auto;
+	text-align:center;
+	z-index:999;
+-moz-box-shadow: 0px 7px 10px #000;
+-webkit-box-shadow: 0px 7px 10px #000;
+box-shadow: 0px 7px 10px #000;
+	 }
+#reply_Login h4{
+	display:block;
+	margin:8px;
+	padding:5px;
+	border-bottom:solid 1px orange;
+	color:#666;
+    font:1.2em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	text-align:center;
+	}
+#reply_Login form{
+	width:300px;
+	height:150px;
+	text-align:center;
+	 }
+#reply_Login input{
+	font-family: 'Bitter', "Helvetica", 'Georgia', 'Times', 'Times' 'New Roman', 'serif';
+	font-size: 1em;
+	width: 251px;
+	height: 2em;
+	padding:0.2em 0.5em 0.2em 0.5em;
+	margin:10px 0;
+	color:#000;
+	background:#fff;
+	border-top:solid 1px #fff;
+	border-left:solid 2px orange;
+	border-right:solid 2px orange;
+	border-bottom:solid 1px #fff;
+    outline:0;
+}
+#reply_Login .login_Submit{
+	position:relative;
+	top:0;
+	right:0;
+	background: #fff; /* IE needs this */
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+	/* IE 8 */
+    filter: alpha(opacity=0); /* IE 5-7 */
+    opacity: 0;
+	color: transparent;
+	border: none;
+	outline: none;
+	width:266px;
+	height: 2.5em;
+	cursor:pointer;
+	z-index: 1;
+}
+#reply_Login  .login_SubmitBG{
+	position:relative;
+	top:-45px;
+	left:17px;
+	display: block;
+	background:orange;
+	border:1px solid orange;
+	color:#ffffff;
+    font:1.2em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	width:264px;
+	line-height: 2em;
+	text-align:center;
+}

@@ -1,0 +1,390 @@
+<?php
+ob_start();
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta Charset="UTF-8"></meta>
+<title>Welcome to 87.9 fm</title>
+<link href="css_main/main.css" rel="stylesheet" type="text/css">
+<script src="javascript/jquery-1.9.1.min.js"></script>
+<script src="javascript/javascript.js"></script>
+
+
+
+<!--THESE ARE FOR THE SLIDER-->
+<link rel="stylesheet" type="text/css" href="slider/css/style6.css" />
+
+<!--THIS IS THE JQUERY LIBRARY, THIS MAKES ALL JQUERYS PLAY-->
+<!--<script language="javascript" type="text/javascript" src="slider/js/jquery.js"></script>-->
+
+
+<script language="javascript" type="text/javascript" src="slider/js/jquery.easing.js"></script>
+<script language="javascript" type="text/javascript" src="slider/js/script.js"></script>
+
+<script type="text/javascript">
+$(document).ready( function(){	
+var buttons = { previous:$('#jslidernews3 .button-previous') ,
+next:$('#jslidernews3 .button-next') };
+var _complete = function(slider, index){ 
+$('#jslidernews3 .slider-description').animate({height:0});
+slider.find(".slider-description").animate({height:130})
+
+};;
+$('#jslidernews3').lofJSidernews( { 
+interval : 10000,
+direction: 'opacity',	
+easing: 'easeOutBounce',
+duration: 1200,
+auto: true,
+mainWidth:800,
+buttons: buttons,
+onComplete:_complete } );	
+});
+</script>
+
+
+</head>
+
+<body>
+
+<header>
+<article id="header_content">
+<section id="logo_box">
+<div style="background:orange; border:solid 3px #c8c8c8; width:150px; height:115px; border-radius:0 0 10px 10px;">
+<img style="border-radius:0 0 10px 10px;" src="images/atl_logo.png" title="Atlantis Radio">
+</div>
+</section>
+<section id="search_box">
+<nav>
+<ul>
+<li><a href="" title="Personally find us">Contact Us</a></li> &nbsp;&nbsp;|&nbsp;&nbsp;
+<li><a href="" title="Join Us">Sign Up</a></li> &nbsp;&nbsp;|&nbsp;&nbsp;
+<li><a href="" title="Already a member?">Log In&nbsp;&nbsp;</a></li>
+</ul>
+</nav>
+<form class="form-wrapper">
+        <div id="searchfeild">
+		<input type="text" placeholder="Search here..." required>
+		</div>
+		<div id="searchBTN">
+        <input type="submit" class="sb-search-submit" value="">
+		<span class="BTNleftarrow"></span>
+		<span class="sb-icon-search"></span>
+		</div>
+</form>
+</section>
+</article>
+</header>
+
+<nav id="nav">
+<ul>
+<li><a href="#" class="current">Option 1</a></li>
+<li><a href="#">Option 2</a></li>
+<li class="dropdown"><a href="#">Option 3</a>
+<ul class="sub-menu">
+<li><a href="#">STATIC</a></li>
+<li><a href="#">DYNAMIC</a></li>
+<li><a href="#">TEMPLATES</a></li>
+<li><a href="#">WEB DEVELOPMENT</a></li>
+<li><a href="#">CONTENT MANAGEMENT</a></li>
+</ul></li>
+<li><a href="#">Option 4</a></li>
+<li class="dropdown"><a href="#">Option 5</a>
+<ul class="sub-menu">
+<li><a href="#">STATIC</a></li>
+<li><a href="#">DYNAMIC</a></li>
+<li><a href="#">TEMPLATES</a></li>
+<li><a href="#">WEB DEVELOPMENT</a></li>
+<li><a href="#">CONTENT MANAGEMENT</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+
+<!--THIS IS THE SLIDER-->
+<!--<article id="slider">-->
+<div id="container">       
+<!------------------------------------- THE CONTENT ------------------------------------------------->
+<div id="jslidernews3" class="lof-slidecontent">
+
+<!--////////////////////////////////////-->
+<div class="preload">
+<div></div>
+</div>
+<!--////////////////////////////////////////-->
+<div  class="button-previous" title="Previous">Previous</div>
+<!-- MAIN CONTENT --> 
+<div class="main-slider-content" style="width:800px; height:300px;">
+
+
+<ul class="sliders-wrap-inner">
+<li>
+<img src="images/banner_Images_1.png" width="800px" height="300px" title="Music from the 80's, 90's & today">
+<div class="slider-description"><!--Something can be typed here-->
+
+<div style="width:700px; height:100px;" class="description-wrapper">
+<a class="readmore" href="#">
+<section style="float:right; background:url(slider/images/bannerLink_Images_1.png); width:200px; height:40px;"></section>
+</a><section style="background:#fff; color:#333; width:300px; height:40px; float:right;">
+<h4 style="margin:3px;">We play you great music made from decades ago till <a style="color:#008810;" href="#">....Read More</a></h4></section>
+<div class="slider-meta">
+
+<!--<a target="_parent" href="#Category-1"></a>-->
+
+</div>
+
+<!--<h4>Content of Newsflash 1</h4>-->
+
+</div>
+</div>
+</li>
+
+
+<li>
+<img src="images/banner_Images_2.png" width="800px" height="300px" title="20 years of great music..">
+<div class="slider-description"><!--Something can be typed here-->
+
+<div class="description-wrapper">
+
+<!--////////////////////////////////////////////-->
+<section style="background:#fff; border-radius:10px; border:solid 1px orange; width:400px; height:50px; margin:30px; padding:5px;">
+<h4 style="color:#666;">Our history has been enriched with great heritage,<br />20 years of serving you with great.....<a style="color:orange;;" href="#">Read more</a></h4>
+</section>
+<!--/////////////////////////////////////////////////-->
+
+<div class="slider-meta">
+
+<!--<a target="_parent" title="Newsflash 2" href="#Category-2">/ Newsflash 2 /</a> 	<i> — Monday, February 15, 2010 12:42</i>>-->
+
+</div>
+
+<!--<h4>Content of Newsflash 2</h4>
+<p>Joomla! makes it easy to launch a Web site of any kind. Whether you want a brochure site or you are...
+<a class="readmore" href="#">Read more </a>
+</p>-->
+
+</div>
+</div>
+</li>
+
+
+<li>
+<img src="images/banner_Images_3.png" width="800px" height="300px" title="Your adult alternative station..">
+<div class="slider-description"><!--Something can be typed here-->
+
+<div class="description-wrapper">
+
+<!--///////////////////////////////////////////////-->
+<article style="width:700px; height:100px;">
+<section style="background:#fff; color:#333; width:200px; height:50px; float:right; border-radius:10px; margin:30px 15px; box-shadow:0 -2px 2px 0 rgba(199, 199, 199, 10), 0 1px 1px 0 #fff, 0 2px 2px 1px red, 0 2px 4px 0 #b2b2b2 inset, 0 -1px 1px 0 #f2f2f2 inset, 0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;">
+<h4 style="margin:10px 8px; color:#666;">Write something about adult alternative..</h4>
+</section>
+<section style="background:#fff; color:#333; width:200px; height:50px; float:right; border-radius:10px; margin:30px 15px; box-shadow:0 -2px 2px 0 rgba(199, 199, 199, 10), 0 1px 1px 0 #fff, 0 2px 2px 1px red, 0 2px 4px 0 #b2b2b2 inset, 0 -1px 1px 0 #f2f2f2 inset, 0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;">
+<h4 style="margin:10px 8px; color:#666;">Write something about adult alternative..</h4>
+</section>
+</article>
+<!--////////////////////////////////////////////////-->
+
+<div class="slider-meta">
+
+<!--<a target="_parent" title="Newsflash 3" href="#Category-3">/ Newsflash 3 /</a> 	<i> — Monday, February 15, 2010 12:42</i>-->
+
+</div>
+
+<!--<h4>Content of Newsflash 3</h4>
+<p>With a library of thousands of free Extensions, you can add what you need as your site grows. Don't...
+<a class="readmore" href="#">Read more </a>
+</p>-->
+
+</div>
+</div>
+</li>
+
+
+<li>
+<img src="images/banner_Images_4.png" width="800px" height="300px" title="24 hours of music..">
+<div><!--Something can be typed here-->
+
+<div class="description-wrapper">
+
+<!--SLIDE UP CONTENT GOES HERE.....-->
+
+<div class="slider-meta"><!--<a target="_parent" title="Newsflash 4" href="#Category-4">/ Newsflash 4 /</a>	<i> — Monday, February 15,
+2010 12:42</i>-->
+
+</div>
+
+<!--<h4>Content of Newsflash 4</h4>
+<p>Joomla! 1.5 - 'Experience the Freedom'!. It has never been easier to create your own dynamic Web...
+<a class="readmore" href="#">Read more </a>
+</p>-->
+</div>
+</div>
+</li>
+
+
+<li>
+<img src="images/banner_Images_5.png" width="800px" height="300px">
+<div class="slider-description"><!--Something can be typed here-->
+
+<div class="description-wrapper">
+
+<!--SLIDE UP CONTENT GOES HERE.....-->
+
+<div class="slider-meta"><!--<a target="_parent" title="Newsflash 5" href="#">/ Newsflash 5 /</a>	<i> — Monday, February 15, 2010
+12:42</i>-->
+
+</div>
+
+<!--<h4>Content of Newsflash 5</h4>
+<p>Joomla! 1.5 - 'Experience the Freedom'!. It has never been easier to create your own dynamic Web...
+<a class="readmore" href="#">Read more </a>
+</p>-->
+</div>
+</div>
+</li>
+
+
+<li>
+<img src="images/banner_Images_6.png" width="800px" height="300px">
+<div class="slider-description"><!--Something can be typed here-->
+
+<div class="description-wrapper">
+
+<section style="background:#fff; color:#333; width:250px; height:80px; float:right; border-radius:10px; border:solid 1px #333; margin:0 30px; box-shadow: 0 -2px 2px 0 rgba(199, 199, 199, 10), 0 1px 1px 0 #fff, 0 2px 4px 0 #b2b2b2 inset, 0 -1px 1px 0 #f2f2f2 inset, 0 15px 15px 0 rgba(41, 41, 41, 0.15) inset;"><h3 style="margin:10px 8px; color:#333;">Reaching out to the descerning listener in Accra & beyond...</h3>
+</section>
+
+<div class="slider-meta"><!--<a target="_parent" title="Newsflash 6" href="#">/ Newsflash 6 /</a>	<i> — Monday, February 15, 2010
+12:42</i>-->
+
+</div>
+
+<!--<h4>Content of Newsflash 6</h4>
+<p>Joomla! 1.5 - 'Experience the Freedom'!. It has never been easier to create your own dynamic Web...
+<a class="readmore" href="#">Read more </a>
+</p>-->
+</div>
+</div>
+</li>
+</ul>
+</div>
+<!------------------------------------- END OF THE CONTENT ------------------------------------------------->
+<div class="button-next" title="Next">Next</div>
+</div> 
+
+    </div>
+<!--</article>-->
+
+
+<article id="content_1"><h3>This is jquery on h3 tag..</h3>
+<button id="hide">Hide this</button>
+<button id="show">Show this</button>
+</article>
+
+
+<article id="content_2">
+<section style="height:auto; padding:0;">
+<form>
+<input type="button" id="comment_BTN" name="comment_Submit" class="comment_Submit" onclick="comment_BTN()" >
+<span class="comment_SubmitBG">
+Leave a Comment...
+</span>
+<div id="div_Comment" style='width:483px; height:80px; position:relative; top:-40px; display:none;'>
+  <textarea id="comment" name="comment" class="comment"></textarea>
+  </div>
+</form>
+</section>
+<section style="height:150px; border:1px solid orange;">kuhkhikuiju</section>
+</article>
+
+
+
+
+
+<aside id="sideBar">
+<article style="background:url('images/socialmedia.png') no-repeat; float:left; width:35px; height:155px; border-left:solid 2px orange;"></article>
+<article style="float:left; width:35px; height:155px;">
+<ul>
+<li>
+<a href="#" title="facebook">
+<img src="images/icon_facebook.png" height="30px" width="30px" align="left">
+</a>
+</li>
+<li>
+<a href="#" title="twitter">
+<img src="images/icon_twitter.png" height="30px" width="30px" align="left">
+</a>
+</li>
+<li>
+<a href="#" title="linked in">
+<img src="images/icon_linked.png" height="30px" width="30px" align="left">
+</a>
+</li>
+<li>
+<a href="#" title="google plus">
+<img src="images/icon_google.png" height="30px" width="30px" align="left">
+</a>
+</li>
+<li>
+<a href="#" title="instagram">
+<img src="images/icon_instagram.png" height="30px" width="30px" align="left">
+</a>
+</li>
+</ul>
+</article>
+</aside>
+
+
+
+
+
+<footer id="footer_1">
+<nav class="footerNav">
+    <section class="col">
+      <h3>Header 1</h3>
+      <div class="col1">
+        <ul>
+          <li><a href="#" title="title 1">Link 1</a></li>
+          <li><a href="#" title="title 2">Link 2</a></li>
+          <li><a href="#" title="title 3">Link 3</a></li>
+          <li><a href="#" title="title 4">Link 4</a></li>
+        </ul>
+      </div>
+      <div class="col2">
+        <ul>
+          <li><a href="#" title="title 5">Link 5</a></li>
+          <li><a href="#" title="title 6">Link 6</a></li>
+          <li><a href="#" title="title 7">Link 7</a></li>
+          <li><a href="#" title="title 8">Link 8</a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="col">
+      <h3>Header 2</h3>
+      <div class="col1">
+        <ul>
+          <li><a href="#" title="title 1">Link 1</a></li>
+          <li><a href="#" title="title 2">Link 2</a></li>
+          <li><a href="#" title="title 3">Link 3</a></li>
+          <li><a href="#" title="title 4">Link 4</a></li>
+        </ul>
+      </div>
+      <div class="col2">
+        <ul>
+          <li><a href="#" title="title 5">Link 5</a></li>
+          <li><a href="#" title="title 6">Link 6</a></li>
+          <li><a href="#" title="title 7">Link 7</a></li>
+          <li><a href="#" title="title 8">Link 8</a></li>
+        </ul>
+      </div>
+    </section>
+  </nav>
+</footer>
+
+<footer id="footer_2">
+<p>Copyright<b>&copy;</b> Atlantis Radio<b>&reg;</b>.  All rights reserved 2016. <a href="#">Privacy Statement</a> |<a href="#"> Legal Terms and Conditions</a></p>
+</footer>
+</body>
+
+</html>

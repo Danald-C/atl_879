@@ -1,0 +1,89 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+
+#contact_Us{
+background:#fff;
+height:370px;
+border:1px solid #c8c8c8;
+width:800px;
+margin:0 auto 15px auto;
+border-radius:10px;
+	}
+	
+	
+
+
+#contact_Us form{
+	width:500px;
+	height:235px;
+	border-radius:5px;
+	padding:30px 55px;
+	margin:0 auto;
+}
+#contact_Us input{
+	font-family: Bitter, "Helvetica", Georgia, Times, Times New Roman, serif;
+	font-size: 1.2em;
+	width: 220px;
+	height: 1.8em;
+	padding:0.2em 0.5em 0.2em 0.5em;
+	margin:0 0 0.8em 0;
+	color:#000;
+	background:#ffffff;
+	border-top:solid 1px #fff;
+	border-left:solid 2px orange;
+	border-right:solid 2px orange;
+	border-bottom:solid 1px #fff;
+	outline:0;
+}
+#contact_Us .contactUS_Submit{
+	position:relative;
+	top:10px;
+	background: #ffffff; /* IE needs this */
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+	/* IE 8 */
+    filter: alpha(opacity=0); /* IE 5-7 */
+    opacity: 0;
+	color: transparent;
+	border: none;
+	outline: none;
+	width:483px;
+	height:40px;
+	cursor:pointer;
+	z-index: 1;
+}
+#contact_Us .contactUS_SubmitBG{
+	position:relative;
+	left:0;
+	top:-40px;
+	display: block;
+	background:orange;
+	color:#ffffff;
+	width:483px;
+	line-height: 40px;
+	font:1.5em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	padding:10px 0;
+	text-align:center;
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	-webkit-font-smoothing: antialiased;
+}
+#contact_Us textarea{
+	font-family: Bitter, "Helvetica", Georgia, Times, Times New Roman, serif;
+	font-size: 1.2em;
+	width: 464px;
+	height: 5.5em;
+	background:#ffffff;
+	border-top:solid 1px #fff;
+	border-left:solid 2px orange;
+	border-right:solid 2px orange;
+	border-bottom:solid 1px #fff;
+	margin-bottom:7px;
+	padding: 0.5em;
+	color:#000;
+	outline:0;
+}
